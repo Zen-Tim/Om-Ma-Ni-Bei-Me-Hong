@@ -17,7 +17,8 @@ var LESSON_VIDEOS = {
   5: "https://youtu.be/3oZk5i2ucGA",
   6: "https://youtu.be/n1dQkXmoBCk",
   7: "https://youtu.be/ZsWu211SsHs",
-  8: "https://youtu.be/rRCQU71WbEM"
+  8: "https://youtu.be/rRCQU71WbEM",
+  9: ""
 };
 
 /* ---- nothing to edit below this line ---- */
